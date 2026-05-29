@@ -1,4 +1,7 @@
-# Skin Disease Detection - Combined Dataset Project
+# Skin Disease Detection - Combined Dataset Project 
+## License
+
+All Rights Reserved © 2026 Yadnyesh Chiplunkar
 
 This project combines the HAM10000 dataset (10,000+ images) with custom skin disease classes for comprehensive skin disease detection.
 
